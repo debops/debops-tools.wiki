@@ -1,1 +1,0 @@
-- [Solutions to problems you may encounter](https://github.com/debops/debops/wiki/Solutions-to-problems-you-may-encounter)
