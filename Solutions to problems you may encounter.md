@@ -35,7 +35,8 @@ This occurs when you use the same container name as one that was previously dele
 
 The ferm role will block ssh connections after you attempt to connect too many times in a row. This is a security precaution to prevent brute force attacks.
 
-If you are testing things locally you may want to add this to your `inventory/group_vars/all.yml` file:
+If you are testing things locally you may want to add this to:  
+`inventory/group_vars/all.yml` file:
 
 ```
 # White list your local network from ever being blocked.
