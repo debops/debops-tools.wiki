@@ -6,6 +6,7 @@
 - [Error when gathering facts while running Ansible](#error-when-gathering-facts-while-running-ansible)
 - [Randomly locked out of SSH with an SSH exchange error](#randomly-locked-out-of-ssh-with-an-ssh-exchange-error)
 - [Containers are unable to ping external hosts](#containers-are-unable-to-ping-external-hosts)
+- [404s when trying to apt install packages](#404s-when-trying-to-apt-install-packages)
 
 ### Role specific
 
@@ -57,6 +58,17 @@ nat_masquerade: True
 Then re-run Ansible on your controller:
 
 `debops -l ansible_controllers -t nat,debops_lxc`.
+
+##### 404s when trying to apt install packages
+
+This is likely due to Debian's CDN not working. It does go out from time to time in certain regions. You can fix this by adding these lines to your `group_vars/all.yml` file.
+
+```
+# Replace the 'us' with whatever region you're in, find a list here:
+# http://debian.mirrors.tds.net/pub/linux/debian/README.mirrors.html
+apt_debian_http_mirror: 'ftp.us.debian.org'
+lxc_template_debootstrap_mirror: 'http://{{ apt_debian_http_mirror }}/debian'
+```
 
 ### Role specific
 
