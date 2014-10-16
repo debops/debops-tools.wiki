@@ -57,7 +57,7 @@ nat_masquerade: True
 
 Then re-run Ansible on your controller:
 
-`debops -l ansible_controllers -t nat,debops_lxc`.
+`debops -l ansible_controllers -t nat,lxc`.
 
 ##### 404s when trying to apt install packages
 
