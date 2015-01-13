@@ -7,7 +7,7 @@
 - [Randomly locked out of SSH with an SSH exchange error](#randomly-locked-out-of-ssh-with-an-ssh-exchange-error)
 - [Containers are unable to ping external hosts](#containers-are-unable-to-ping-external-hosts)
 - [404s when trying to apt install packages](#404s-when-trying-to-apt-install-packages)
-- [`netaddr` isn't found](#netaddr-is-not-found)
+- [`netaddr` isn't found](#netaddr-isnt-found)
 - [Can't ssh to the host and are using Vagrant](#cant-ssh-to-the-host-and-are-using-vagrant)
 - [How do I bypass having to supply the Vagrant user every run?](#how-do-i-bypass-having-to-supply-the-vagrant-user-every-run)
 
@@ -81,7 +81,7 @@ To remedy this you should uninstall Ansible from your system and `pip install an
 
 ##### Can't ssh to the host and are using Vagrant
 
-This is due to how Vagrant works. Simply reboot the VM and you should be able to ssh into it.
+This is due to how Vagrant works. Reboot the VM and you should be able to ssh into it.
 
 ##### How do I bypass having to supply the Vagrant user every run?
 
