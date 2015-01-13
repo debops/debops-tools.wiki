@@ -7,6 +7,9 @@
 - [Randomly locked out of SSH with an SSH exchange error](#randomly-locked-out-of-ssh-with-an-ssh-exchange-error)
 - [Containers are unable to ping external hosts](#containers-are-unable-to-ping-external-hosts)
 - [404s when trying to apt install packages](#404s-when-trying-to-apt-install-packages)
+- [`netaddr` isn't found](#netaddr-is-not-found)
+- [Can't ssh to the host and are using Vagrant](#cannot-ssh-to-the-host-and-are-using-vagrant]
+- [How do I bypass having to supply the Vagrant user every run?](#how-do-I-bypass-having-to-supply-the-Vagrant-user-every-run)
 
 ### Role specific
 
@@ -68,6 +71,27 @@ This is likely due to Debian's CDN not working. It does go out from time to time
 # http://debian.mirrors.tds.net/pub/linux/debian/README.mirrors.html
 apt_debian_http_mirror: 'ftp.us.debian.org'
 lxc_template_debootstrap_mirror: 'http://{{ apt_debian_http_mirror }}/debian'
+```
+
+##### `netaddr` isn't found
+
+This commonly happens on OSX but can happen anywhere. For example if you installed Ansible with brew or another package manager and pip installed DebOps then the `netaddr` package won't be available to Ansible.
+
+To remedy this you should uninstall Ansible from your system and `pip install ansible`.
+
+##### Can't ssh to the host and are using Vagrant
+
+This is due to how Vagrant works. Simply reboot the VM and you should be able to ssh into it.
+
+##### How do I bypass having to supply the Vagrant user every run?
+
+In your DebOps project directory edit your `debops.cfg` to look like this:
+
+```
+[ansible defaults]
+private_key_file = ~/.vagrant.d/insecure_private_key
+remote_user = vagrant
+host_key_checking = False
 ```
 
 ### Role specific
