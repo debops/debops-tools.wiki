@@ -10,6 +10,7 @@
 - [`netaddr` isn't found](#netaddr-isnt-found)
 - [Can't ssh to the host and are using Vagrant](#cant-ssh-to-the-host-and-are-using-vagrant)
 - [How do I bypass having to supply the Vagrant user every run?](#how-do-i-bypass-having-to-supply-the-vagrant-user-every-run)
+- [Could not open a connection to your authentication agent](#could-not-open-a-connection-to-your authentication-agent)
 
 ### Role specific
 
@@ -93,6 +94,14 @@ private_key_file = ~/.vagrant.d/insecure_private_key
 remote_user = vagrant
 host_key_checking = False
 ```
+
+##### Could not open a connection to your authentication agent
+
+This commonly happens in a scenario where you're on your workstation and you have DebOps installed in a virtual machine and you run DebOps from within the virtual machine.
+
+On your workstation run `ssh-add` and fix any permission issues. Then open or create `~/.ssh/config` and add `ForwardAgent yes` to it. You must re-login at this point.
+
+Now you will be able to ssh into your VM and run any plays without coming across that error. Just make sure you understand [what agent forwarding does](http://docstore.mik.ua/orelly/networking_2ndEd/ssh/ch02_05.htm).
 
 ### Role specific
 
