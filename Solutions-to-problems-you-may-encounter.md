@@ -8,8 +8,8 @@
 - [Containers are unable to ping external hosts](#containers-are-unable-to-ping-external-hosts)
 - [404s when trying to apt install packages](#404s-when-trying-to-apt-install-packages)
 - [`netaddr` isn't found](#netaddr-is-not-found)
-- [Can't ssh to the host and are using Vagrant](#cannot-ssh-to-the-host-and-are-using-vagrant)
-- [How do I bypass having to supply the Vagrant user every run?](#how-do-I-bypass-having-to-supply-the-Vagrant-user-every-run)
+- [Can't ssh to the host and are using Vagrant](#cant-ssh-to-the-host-and-are-using-vagrant)
+- [How do I bypass having to supply the Vagrant user every run?](#how-do-i-bypass-having-to-supply-the-vagrant-user-every-run)
 
 ### Role specific
 
