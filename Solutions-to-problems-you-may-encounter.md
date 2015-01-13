@@ -10,7 +10,7 @@
 - [`netaddr` isn't found](#netaddr-isnt-found)
 - [Can't ssh to the host and are using Vagrant](#cant-ssh-to-the-host-and-are-using-vagrant)
 - [How do I bypass having to supply the Vagrant user every run?](#how-do-i-bypass-having-to-supply-the-vagrant-user-every-run)
-- [Could not open a connection to your authentication agent](#could-not-open-a-connection-to-your authentication-agent)
+- [Could not open a connection to your authentication agent](#could-not-open-a-connection-to-your-authentication-agent)
 
 ### Role specific
 
